@@ -131,7 +131,7 @@
         </g:if>
 
         annotateDatasetOnExport: ${Boolean.valueOf(config.annotateDatasetOnExport)},
-        qc: '${config.qc}',
+        qc: '${raw(config.qc?.encodeAsJavaScript())}',
 
         validUrls: [
             'self',
